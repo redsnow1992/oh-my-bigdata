@@ -1,0 +1,26 @@
+这是本次计划覆盖的顶层模块清单（基于 apache/flink repo root）：
+
+- flink-runtime
+- flink-runtime-web
+- flink-state-backends
+- flink-table
+- flink-connectors
+- flink-clients
+- flink-core
+- flink-datastream
+- flink-datastream-api
+- flink-streaming-java
+- flink-python
+- flink-kubernetes
+- flink-metrics
+- flink-rpc
+- flink-filesystems
+- flink-formats
+- flink-libraries
+- flink-examples
+- flink-quickstart
+- flink-yarn
+- flink-annotations
+- flink-docs
+
+说明：后续会为上述每个模块创建单独的 Markdown 文档，已先提交 flink-runtime 的完整文档作为模板样例，其余模块当前提交为占位骨架，后续我会逐个完善 "版本演进时间线"（包含 release/tag、PR 链接与源码位置）。
